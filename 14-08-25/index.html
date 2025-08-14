@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+        }
+
+        .top-bar {
+            background: #ffc107;
+            font-size: 0.85rem;
+        }
+
+        .header-bar {
+            background: #f26522;
+            color: white;
+            padding: 15px 0;
+        }
+
+        .logo {
+            height: 60px;
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 500;
+        }
+
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        .news-section {
+            padding: 40px 0;
+        }
+
+        .news-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .footer {
+            background: #222;
+            color: #ddd;
+            padding: 40px 0;
+        }
+
+        .footer a {
+            color: #ccc;
+            text-decoration: none;
+        }
+
+        .dropdown-menu {
+            left: auto;
+            right: 0;
+            /* ถ้าต้องการให้ชิดขวาของเมนู */
+        }
+
+        /* เปิด dropdown เมื่อ hover */
+        .dropdown:hover .dropdown-menu {
+            display: block;
+            margin-top: 0;
+            /* ปรับให้ไม่กระโดด */
+        }
+
+        /* กำหนดระยะและเงาให้เมนู dropdown */
+        .dropdown-menu {
+            margin-top: 0.5rem;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        /* ปรับขนาดตัวอักษรใน dropdown */
+        .dropdown-item {
+            font-size: 0.95rem;
+            padding: 10px 20px;
+        }
+
+       
+    .carousel-item img {
+        width: 100vw;
+        height: 400px; /* ปรับความสูงตามต้องการ */
+        object-fit: cover;
+        display: block;
+    }
+    </style>
+</head>
+
+<body>
+
+
+    <!-- Header with Logo and Links -->
+    <div class="header-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <img src="kmutnb_index_Logo.png" alt="KMUTNB Logo" class="logo me-3">
+                <div>
+                    <h5 class="mb-0">มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</h5>
+                    <small>King Mongkut’s University of Technology North Bangkok</small>
+                </div>
+            </div>
+            <div class="d-flex align-items-center">
+                <a href="#" class="btn btn-sm btn-outline-light me-2">นักศึกษา</a>
+                <a href="#" class="btn btn-sm btn-outline-light me-2">ศิษย์เก่า</a>
+                <a href="#" class="btn btn-sm btn-outline-light me-2">บุคลากร</a>
+                <input type="search" class="form-control form-control-sm" placeholder="ค้นหา" style="width: 200px;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">หน้าแรก</a>
+                    </li>
+
+                    <!-- เกี่ยวกับ มจพ. -->
+                    <li class="nav-item dropdown border-start border-secondary">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">เกี่ยวกับ มจพ.</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ประวัติความเป็นมา</a></li>
+                            <li><a class="dropdown-item" href="#">โครงสร้างองค์กร</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- คณะและหน่วยงาน -->
+                    <li class="nav-item dropdown border-start border-secondary">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">คณะและหน่วยงาน</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">คณะวิศวกรรมศาสตร์</a></li>
+                            <li><a class="dropdown-item" href="#">คณะครุศาสตร์อุตสาหกรรม</a></li>
+                            <li><a class="dropdown-item" href="#">TGGS</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- รับสมัครนักศึกษา -->
+                    <li class="nav-item dropdown border-start border-secondary">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">รับสมัครนักศึกษา</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ปริญญาตรี</a></li>
+                            <li><a class="dropdown-item" href="#">บัณฑิตศึกษา</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- เมนูอื่น ๆ -->
+                    <li class="nav-item border-start border-secondary">
+                        <a class="nav-link" href="#">วิจัยและบริการวิชาการ</a>
+                    </li>
+
+                    <li class="nav-item border-start border-secondary">
+                        <a class="nav-link" href="#">ติดต่อ</a>
+                    </li>
+
+                    <!-- ชีวิตในรั้วมหาวิทยาลัย -->
+                    <li class="nav-item dropdown border-start border-secondary">
+                        <a class="nav-link dropdown-toggle" href="#"
+                            data-bs-toggle="dropdown">ชีวิตในรั้วมหาวิทยาลัย</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">กิจกรรม</a></li>
+                            <li><a class="dropdown-item" href="#">สโมสรนักศึกษา</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel เต็มจอความสูงกำหนดเอง -->
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="5000">
+            <img src="สกรีนช็อต 2025-08-14 161139.png" class="d-block w-100" alt="Slide 1">
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+            <img src="สกรีนช็อต 2025-08-14 161345.png" class="d-block w-100" alt="Slide 2">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+
+
+
+    <!-- เมนูลัดหลัง Slide -->
+    <div class="bg-light py-2 border-top border-bottom">
+        <div class="container d-flex align-items-center">
+            <div class="d-flex flex-grow-1 justify-content-between">
+                <a href="#"
+                    class="text-decoration-none text-dark d-flex align-items-center px-3 py-2 border rounded me-2">
+                    <span style="font-size: 1.4rem; color: #f26522;" class="me-2">🏛️</span>
+                    <span class="fw-bold">ข่าวมหาวิทยาลัย</span>
+                </a>
+                <a href="#"
+                    class="text-decoration-none text-dark d-flex align-items-center px-3 py-2 border rounded me-2">
+                    <span style="font-size: 1.4rem;" class="me-2">📚</span>
+                    <span class="fw-bold">ข่าวทุนวิจัย/อบรม</span>
+                </a>
+                <a href="#"
+                    class="text-decoration-none text-dark d-flex align-items-center px-3 py-2 border rounded me-2">
+                    <span style="font-size: 1.4rem;" class="me-2">👤</span>
+                    <span class="fw-bold">ข่าวนักศึกษา</span>
+                </a>
+                <a href="#" class="text-decoration-none text-dark d-flex align-items-center px-3 py-2 border rounded">
+                    <span style="font-size: 1.4rem;" class="me-2">📖</span>
+                    <span class="fw-bold">ข่าวรับสมัครนักศึกษา</span>
+                </a>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <div class="news-section">
+        <div class="container">
+            <h4 class="mb-4">ข่าวล่าสุด</h4>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="program-TCAS69-(1).jpg" alt="ข่าว 1" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                มจพ. เปิดรับสมัครนักศึกษาใหม่ ระดับ ปวช.-ปริญญาตรี ปีการศึกษา 2569 (TCAS1-TCAS4)
+                            </h5>
+                            <p class="card-text">
+                                มจพ. เปิดรับสมัครนักศึกษาใหม่ ระดับ ปวช.-ปริญญาตรี ปีการศึกษา 2569 (TCAS1-TCAS4)
+                            </p>
+                            <small>06/08/2568</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="9.jpg" alt="ข่าว 2" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                มจพ. กำหนดทอดผ้าป่าสามัคคี ประจำปี พ.ศ. 2568 ณ วัดมัชฌันติการาม (วัดน้อย) 13 ก.ย. นี้
+                            </h5>
+                            <p class="card-text">
+                                มจพ. กำหนดทอดผ้าป่าสามัคคี ประจำปี พ.ศ. 2568 ณ วัดมัชฌันติการาม (วัดน้อย) 13 ก.ย. นี้
+                            </p>
+                            <small>01/08/2568</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="ขนาด-1100x620px.jpg" alt="ข่าว 3" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                มจพ. กำหนดวันขึ้นทะเบียนบัณฑิตและพิธีพระราชทานปริญญาบัตร ปีการศึกษา 2567 (2568) &...
+                            </h5>
+                            <p class="card-text">
+                                มจพ. กำหนดวันขึ้นทะเบียนบัณฑิตและพิธีพระราชทานปริญญาบัตร ประจำปีการศึกษา 2567 (2568)
+                                &...
+                            </p>
+                            <small>15/07/2568</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="4.jpg" alt="ข่าว 4" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                ภาควิชาวิศวกรรมโยธา คณะวิศวกรรมศาสตร์ มจพ. จัดประชุมวิชาการระดับนานาชาติ 20-22 ต.ค. นี้
+                            </h5>
+                            <p class="card-text">
+                                ภาควิชาวิศวกรรมโยธา คณะวิศวกรรมศาสตร์ มจพ. จัดประชุมวิชาการระดับนานาชาติ 20-22 ต.ค. นี้
+                            </p>
+                            <small>08/07/2568</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ข่าวที่ 5 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="5.png" alt="ข่าว 5" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                ประกาศมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ เรื่อง ความปลอดภัยของอาคาร
+                            </h5>
+                            <p class="card-text">
+                                ประกาศมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ เรื่อง ความปลอดภัยของอาคาร
+                            </p>
+                            <small>วันที่ประกาศไม่ระบุ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ข่าวที่ 6 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="6.jpg" alt="ข่าว 6" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                โปรดเกล้าฯ ศ.ดร.ธนินทร์ ศิลป์จาร ดำรงตำแหน่งอธิการบดี มจพ.
+                            </h5>
+                            <p class="card-text">
+                                โปรดเกล้าฯ ศ.ดร.ธนินทร์ ศิลป์จาร ดำรงตำแหน่งอธิการบดี มจพ.
+                            </p>
+                            <small>วันที่ประกาศไม่ระบุ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ข่าวที่ 7 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="7.jpg" alt="ข่าว 7" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                การแอบอ้างเป็นหน่วยงานที่ได้รับอนุญาตให้เป็นตัวแทนของมหาวิทยาลัย
+                            </h5>
+                            <p class="card-text">
+                                การแอบอ้างเป็นหน่วยงานที่ได้รับอนุญาตให้เป็นตัวแทนของมหาวิทยาลัย
+                            </p>
+                            <small>วันที่ประกาศไม่ระบุ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ข่าวที่ 8 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card news-card">
+                        <img src="8.jpg" alt="ข่าว 8" />
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                มจพ. ครองอันดับ 2 ต่อเนื่อง ม.ไทย ด้านคุณภาพงานวิจัย ในการจัดอันดับ THE World
+                            </h5>
+                            <p class="card-text">
+                                มจพ. ครองอันดับ 2 ต่อเนื่อง ม.ไทย ด้านคุณภาพงานวิจัย ในการจัดอันดับ THE World
+                            </p>
+                            <small>วันที่ประกาศไม่ระบุ</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h6>ติดต่อ</h6>
+                    <p>1518 ถนนประชาราษฎร์ 1 แขวงวงศ์สว่าง เขตบางซื่อ กรุงเทพฯ 10800<br>
+                        โทร: +66 2 555-2000<br>
+                        อีเมล: contact@op.kmutnb.ac.th</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>ลิงก์ด่วน</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#">หน้าแรก</a></li>
+                        <li><a href="#">ข่าวสาร</a></li>
+                        <li><a href="#">ติดต่อ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-end">
+                    <small>© 2025 มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+apps-fileview.texmex_20250807.00_p1
+index.html
+กำลังแสดง index.html
